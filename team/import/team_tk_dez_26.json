@@ -1,0 +1,754 @@
+{
+  "titulo": "Thalita Kum - Dezembro 2026",
+  "nodes": [
+    {
+      "id": "1",
+      "name": "Coordenação",
+      "title": "Coordenação"
+    },
+    {
+      "id": "2",
+      "name": "Wilson",
+      "title": "Coordenador",
+      "parentId": "1"
+    },
+    {
+      "id": "3",
+      "name": "Interna",
+      "title": "Referência Interna",
+      "parentId": "1"
+    },
+    {
+      "id": "4",
+      "name": "Maria Lívia",
+      "title": "Referência",
+      "parentId": "3"
+    },
+    {
+      "id": "5",
+      "name": "Michel",
+      "title": "Referência",
+      "parentId": "3"
+    },
+    {
+      "id": "6",
+      "name": "Animadores🧑🏻‍🎤",
+      "title": "Animadores🧑🏻‍🎤",
+      "parentId": "3"
+    },
+    {
+      "id": "7",
+      "name": "Antonella(Sorocaba)",
+      "title": "Servo",
+      "parentId": "6",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "8",
+      "name": "Baliza⏱️",
+      "title": "Baliza⏱️",
+      "parentId": "3"
+    },
+    {
+      "id": "9",
+      "name": "Rosy",
+      "title": "Servo",
+      "parentId": "8",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "10",
+      "name": "Ivan",
+      "title": "Servo",
+      "parentId": "8",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "11",
+      "name": "Comunicação📷",
+      "title": "Comunicação📷",
+      "parentId": "3"
+    },
+    {
+      "id": "12",
+      "name": "Isadora",
+      "title": "Servo",
+      "parentId": "11",
+      "confirmado": true,
+      "isReferencia": true,
+      "dias": []
+    },
+    {
+      "id": "13",
+      "name": "Bruno Passos",
+      "title": "Servo",
+      "parentId": "11",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "14",
+      "name": "Marina Lukasiunas",
+      "title": "Servo",
+      "parentId": "11",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "15",
+      "name": "Dança💃",
+      "title": "Dança💃",
+      "parentId": "3"
+    },
+    {
+      "id": "16",
+      "name": "Maria Vitória(Sorocaba)",
+      "title": "Servo",
+      "parentId": "15",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "17",
+      "name": "João Paulo",
+      "title": "Servo",
+      "parentId": "15",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "18",
+      "name": "Intercessão🛐",
+      "title": "Intercessão🛐",
+      "parentId": "3"
+    },
+    {
+      "id": "19",
+      "name": "Fatinha",
+      "title": "Servo",
+      "parentId": "18",
+      "confirmado": true,
+      "isReferencia": true,
+      "dias": []
+    },
+    {
+      "id": "20",
+      "name": "Jaque",
+      "title": "Servo",
+      "parentId": "18",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "21",
+      "name": "Marília",
+      "title": "Servo",
+      "parentId": "18",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "22",
+      "name": "Célia",
+      "title": "Servo",
+      "parentId": "18",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "23",
+      "name": "Sizemon",
+      "title": "Servo",
+      "parentId": "18",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "24",
+      "name": "Nita",
+      "title": "Servo",
+      "parentId": "18",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "25",
+      "name": "Liturgia🕯️",
+      "title": "Liturgia🕯️",
+      "parentId": "3"
+    },
+    {
+      "id": "26",
+      "name": "Ana Dayse",
+      "title": "Servo",
+      "parentId": "25",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "27",
+      "name": "Lojinha🛍️",
+      "title": "Lojinha🛍️",
+      "parentId": "3"
+    },
+    {
+      "id": "28",
+      "name": "João Miguel",
+      "title": "Servo",
+      "parentId": "27",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "29",
+      "name": "Música🎶",
+      "title": "Música🎶",
+      "parentId": "3"
+    },
+    {
+      "id": "30",
+      "name": "Angélica🎤🎸",
+      "title": "Servo",
+      "parentId": "29",
+      "confirmado": true,
+      "isReferencia": true,
+      "dias": []
+    },
+    {
+      "id": "31",
+      "name": "Biel🎤🎸🥁",
+      "title": "Servo",
+      "parentId": "29",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "32",
+      "name": "Felipe Sousa🎸🥁",
+      "title": "Servo",
+      "parentId": "29",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "33",
+      "name": "Beatriz🎤",
+      "title": "Servo",
+      "parentId": "29",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "34",
+      "name": "Léo (Sorocaba)",
+      "title": "Servo",
+      "parentId": "29",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "35",
+      "name": "Anderson (Sorocaba)",
+      "title": "Servo",
+      "parentId": "29",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "36",
+      "name": "Redison",
+      "title": "Servo",
+      "parentId": "29",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "37",
+      "name": "Pastores🐑",
+      "title": "Pastores🐑",
+      "parentId": "3"
+    },
+    {
+      "id": "38",
+      "name": "Bruno",
+      "title": "Servo",
+      "parentId": "37",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "39",
+      "name": "Junior",
+      "title": "Servo",
+      "parentId": "37",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "40",
+      "name": "Cely",
+      "title": "Servo",
+      "parentId": "37",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "41",
+      "name": "Natalia",
+      "title": "Servo",
+      "parentId": "37",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "42",
+      "name": "Lourdinha",
+      "title": "Servo",
+      "parentId": "37",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "43",
+      "name": "Ticiane",
+      "title": "Servo",
+      "parentId": "37",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "44",
+      "name": "Valter",
+      "title": "Servo",
+      "parentId": "37",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "45",
+      "name": "Técnica💻",
+      "title": "Técnica💻",
+      "parentId": "3"
+    },
+    {
+      "id": "46",
+      "name": "Vando",
+      "title": "Servo",
+      "parentId": "45",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "47",
+      "name": "Externa",
+      "title": "Referência Externa",
+      "parentId": "1"
+    },
+    {
+      "id": "48",
+      "name": "Mircis",
+      "title": "Referência",
+      "parentId": "47"
+    },
+    {
+      "id": "49",
+      "name": "Teresinha",
+      "title": "Referência",
+      "parentId": "47"
+    },
+    {
+      "id": "50",
+      "name": "Cozinha👨‍🍳",
+      "title": "Cozinha👨‍🍳",
+      "parentId": "47"
+    },
+    {
+      "id": "51",
+      "name": "Lucimara",
+      "title": "Servo",
+      "parentId": "50",
+      "confirmado": true,
+      "isReferencia": true,
+      "dias": []
+    },
+    {
+      "id": "52",
+      "name": "Ricardo",
+      "title": "Servo",
+      "parentId": "50",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "53",
+      "name": "Margarida",
+      "title": "Servo",
+      "parentId": "50",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "54",
+      "name": "Adê",
+      "title": "Servo",
+      "parentId": "50",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "55",
+      "name": "Ariane",
+      "title": "Servo",
+      "parentId": "50",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "56",
+      "name": "Decoração✨",
+      "title": "Decoração✨",
+      "parentId": "47"
+    },
+    {
+      "id": "57",
+      "name": "Andréa",
+      "title": "Servo",
+      "parentId": "56",
+      "confirmado": true,
+      "isReferencia": true,
+      "dias": []
+    },
+    {
+      "id": "58",
+      "name": "Luana",
+      "title": "Servo",
+      "parentId": "56",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "59",
+      "name": "Enfermagem🩺",
+      "title": "Enfermagem🩺",
+      "parentId": "47"
+    },
+    {
+      "id": "60",
+      "name": "Maria Angélica",
+      "title": "Servo",
+      "parentId": "59",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "61",
+      "name": "Ordem e Limpeza🧹",
+      "title": "Ordem e Limpeza🧹",
+      "parentId": "47"
+    },
+    {
+      "id": "62",
+      "name": "Everton",
+      "title": "Servo",
+      "parentId": "61",
+      "confirmado": true,
+      "isReferencia": true,
+      "dias": []
+    },
+    {
+      "id": "63",
+      "name": "Henrique",
+      "title": "Servo",
+      "parentId": "61",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "64",
+      "name": "Giovana",
+      "title": "Servo",
+      "parentId": "61",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "65",
+      "name": "Rosângela",
+      "title": "Servo",
+      "parentId": "61",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "66",
+      "name": "Salão☕",
+      "title": "Salão☕",
+      "parentId": "47"
+    },
+    {
+      "id": "67",
+      "name": "Ida",
+      "title": "Servo",
+      "parentId": "66",
+      "confirmado": true,
+      "isReferencia": true,
+      "dias": []
+    },
+    {
+      "id": "68",
+      "name": "Lucas",
+      "title": "Servo",
+      "parentId": "66",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "69",
+      "name": "Lidiane",
+      "title": "Servo",
+      "parentId": "66",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "70",
+      "name": "Maria Angélica",
+      "title": "Servo",
+      "parentId": "66",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "71",
+      "name": "Secretaria📚",
+      "title": "Secretaria📚",
+      "parentId": "47"
+    },
+    {
+      "id": "72",
+      "name": "Mariana",
+      "title": "Servo",
+      "parentId": "71",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "73",
+      "name": "Gabi",
+      "title": "Servo",
+      "parentId": "71",
+      "confirmado": true,
+      "isReferencia": true,
+      "dias": []
+    },
+    {
+      "id": "74",
+      "name": "Maria Julia",
+      "title": "Servo",
+      "parentId": "71",
+      "confirmado": true,
+      "isReferencia": false,
+      "dias": []
+    },
+    {
+      "id": "75",
+      "name": "Apoio",
+      "title": "Apoio",
+      "parentId": "1"
+    },
+    {
+      "id": "76",
+      "name": "Se Lançar💪🏻",
+      "title": "Se Lançar💪🏻",
+      "parentId": "75"
+    },
+    {
+      "id": "77",
+      "name": "Everton",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "78",
+      "name": "Fabiano",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": true
+    },
+    {
+      "id": "79",
+      "name": "Junior",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "80",
+      "name": "Vando",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "81",
+      "name": "Marcelo Pacheco",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "82",
+      "name": "Ivan",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "83",
+      "name": "Redison",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "84",
+      "name": "Bruno",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "85",
+      "name": "Valter",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "86",
+      "name": "Henrique",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "87",
+      "name": "Lucas",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "88",
+      "name": "Bruno Jr",
+      "title": "Servo",
+      "parentId": "76",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "89",
+      "name": "Suporte🛠️",
+      "title": "Suporte🛠️",
+      "parentId": "75"
+    },
+    {
+      "id": "90",
+      "name": "Fabiano",
+      "title": "Servo",
+      "parentId": "89",
+      "confirmado": true,
+      "isReferencia": true
+    },
+    {
+      "id": "91",
+      "name": "Adalberto",
+      "title": "Servo",
+      "parentId": "89",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "92",
+      "name": "Marcia Novikoff",
+      "title": "Servo",
+      "parentId": "89",
+      "confirmado": true,
+      "isReferencia": false
+    },
+    {
+      "id": "93",
+      "name": "Transporte e Compras🚖",
+      "title": "Transporte e Compras🚖",
+      "parentId": "75"
+    }
+  ],
+  "links": [
+    {
+      "from": "75",
+      "to": "3",
+      "type": "responde_para"
+    },
+    {
+      "from": "75",
+      "to": "47",
+      "type": "responde_para"
+    }
+  ]
+}
