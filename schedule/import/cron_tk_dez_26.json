@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-07T20:06:17.063Z",
+  "exportedAt": "2026-12-08T00:49:55.215Z",
   "current": {
     "evangelizacao": "Thalita Kum Dezembro/2026",
     "lista": [
@@ -419,7 +419,7 @@
         "nome": "",
         "servo": "",
         "inicio": "09:00",
-        "fim": "09:20",
+        "fim": "09:10",
         "destaque": false,
         "obs": "",
         "id": "id_1790342158922_0.4257140369170599"
@@ -464,7 +464,7 @@
         "dia": "Domingo",
         "data": "2026-12-13",
         "tipo": "Momento",
-        "nome": "Partilha Direcionada",
+        "nome": "Pastoreio Direcionado",
         "servo": "Pastores",
         "inicio": "11:10",
         "fim": "11:40",
@@ -502,8 +502,8 @@
         "tipo": "Almoço",
         "nome": "",
         "servo": "",
-        "inicio": "13:30",
-        "fim": "14:30",
+        "inicio": "14:00",
+        "fim": "15:00",
         "destaque": false,
         "obs": "",
         "id": "id_1790342158922_0.22152684673363332"
@@ -514,8 +514,8 @@
         "tipo": "Animação",
         "nome": "",
         "servo": "",
-        "inicio": "14:30",
-        "fim": "14:40",
+        "inicio": "15:00",
+        "fim": "15:10",
         "destaque": false,
         "obs": "",
         "id": "id_1790342158922_0.4820061941524697"
@@ -526,8 +526,8 @@
         "tipo": "Pregação",
         "nome": "Vida Nova",
         "servo": "Wilson e Maria Lívia",
-        "inicio": "14:40",
-        "fim": "15:20",
+        "inicio": "15:10",
+        "fim": "15:50",
         "destaque": false,
         "obs": "",
         "id": "id_1790342158922_0.4047038010174562"
@@ -538,8 +538,8 @@
         "tipo": "Momento",
         "nome": "Retrospectiva + Cartas",
         "servo": "Animadores",
-        "inicio": "15:20",
-        "fim": "15:50",
+        "inicio": "15:50",
+        "fim": "16:10",
         "destaque": false,
         "obs": "",
         "id": "id_1790342158922_0.9074480917542265"
@@ -550,8 +550,8 @@
         "tipo": "Momento",
         "nome": "Pais e Família",
         "servo": "",
-        "inicio": "15:50",
-        "fim": "16:20",
+        "inicio": "16:10",
+        "fim": "16:40",
         "destaque": false,
         "obs": "",
         "id": "id_1790342158922_0.021908157691929442"
@@ -562,7 +562,7 @@
         "tipo": "Intervalo",
         "nome": "Preparação para Santa Missa",
         "servo": "Equipe Litúrgica",
-        "inicio": "16:30",
+        "inicio": "16:40",
         "fim": "17:00",
         "destaque": false,
         "obs": "",
@@ -593,25 +593,13 @@
         "id": "id_1790342158922_0.09334850308020182"
       },
       {
-        "dia": "Sábado",
-        "data": "2026-12-12",
-        "tipo": "Dinâmica",
-        "nome": "Levar Maria para Casa",
-        "servo": "",
-        "inicio": "17:40",
-        "fim": "18:00",
-        "destaque": false,
-        "obs": "",
-        "id": "id_1796670165556_0.4655550911585521"
-      },
-      {
         "dia": "Domingo",
         "data": "2026-12-13",
         "tipo": "",
         "nome": "Vídeo Institucional Aliança de Misericórdia",
         "servo": "",
-        "inicio": "09:20",
-        "fim": "09:30",
+        "inicio": "09:10",
+        "fim": "09:40",
         "destaque": false,
         "obs": "",
         "id": "id_1796671989654_0.9064639786104856"
