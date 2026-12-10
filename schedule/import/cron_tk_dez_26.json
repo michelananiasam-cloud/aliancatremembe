@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-08T00:49:55.215Z",
+  "exportedAt": "2026-12-10T16:09:18.693Z",
   "current": {
     "evangelizacao": "Thalita Kum Dezembro/2026",
     "lista": [
@@ -297,7 +297,7 @@
         "data": "2026-12-12",
         "tipo": "Pregação",
         "nome": "Maria",
-        "servo": "Gabi e Marília",
+        "servo": "Gabi e Lina",
         "inicio": "18:00",
         "fim": "18:40",
         "destaque": false,
@@ -525,7 +525,7 @@
         "data": "2026-12-13",
         "tipo": "Pregação",
         "nome": "Vida Nova",
-        "servo": "Wilson e Maria Lívia",
+        "servo": "Wilson e Lina",
         "inicio": "15:10",
         "fim": "15:50",
         "destaque": false,
